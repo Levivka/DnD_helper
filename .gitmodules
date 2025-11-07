@@ -1,0 +1,15 @@
+[submodule "CharlistService"]
+	path = CharlistService
+	url = git@github.com:Levivka/CharlistService.git
+[submodule "KnowledgeService"]
+	path = KnowledgeService
+	url = git@github.com:Levivka/KnowledgeService.git
+[submodule "UserService"]
+	path = UserService
+	url = git@github.com:Levivka/UserService.git
+[submodule "LootGeneratorService"]
+	path = LootGeneratorService
+	url = git@github.com:Levivka/LootGeneratorService.git
+[submodule "DicesService"]
+	path = DicesService
+	url = git@github.com:Levivka/DicesService.git
